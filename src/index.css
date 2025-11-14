@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --chip-radius: 9999px;
+}
+
+.container-page {
+  @apply max-w-5xl mx-auto px-4;
+}
+.card {
+  @apply bg-white shadow-sm rounded-2xl border border-slate-200;
+}
+.input {
+  @apply w-full rounded-lg border border-slate-300 px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-500;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-3 py-2 font-medium border border-transparent;
+}
+.btn-primary { @apply bg-indigo-600 text-white hover:bg-indigo-700; }
+.btn-ghost { @apply bg-white text-slate-700 border-slate-300 hover:bg-slate-50; }
+.btn-danger { @apply bg-rose-600 text-white hover:bg-rose-700; }
+.badge {
+  @apply inline-flex items-center px-2 py-1 text-xs font-semibold rounded-full;
+}
